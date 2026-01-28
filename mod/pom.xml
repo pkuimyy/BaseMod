@@ -22,14 +22,14 @@
             <artifactId>slaythespire</artifactId>
             <version>${SlayTheSpire.version}</version>
             <scope>system</scope>
-            <systemPath>${basedir}/../../lib/desktop-1.0.jar</systemPath>
+            <systemPath>${basedir}/../../ModTheSpireRunner/lib/desktop-1.0.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.evacipated.cardcrawl</groupId>
             <artifactId>ModTheSpire</artifactId>
             <version>${ModTheSpire.version}</version>
             <scope>system</scope>
-            <systemPath>${basedir}/../../lib/ModTheSpire.jar</systemPath>
+            <systemPath>${basedir}/../../ModTheSpireRunner/lib/ModTheSpire.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>com.github.trixt0r</groupId>
@@ -127,8 +127,10 @@
                         <phase>package</phase>
                         <configuration>
                             <target>
-                                <copy file="target/${artifactId}.jar" tofile="../../_ModTheSpire/mods/${artifactId}.jar"/>
-                                <copy file="target/${artifactId}.jar" tofile="../../lib/${artifactId}.jar"/>
+                                <copy file="target/${artifactId}.jar"
+                                        tofile="../../ModTheSpireRunner/mods/${artifactId}.jar"/>
+                                <copy file="target/${artifactId}.jar"
+                                        tofile="../../ModTheSpireRunner/lib/${artifactId}.jar"/>
                             </target>
                         </configuration>
                         <goals>
